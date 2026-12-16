@@ -19,7 +19,7 @@ python main.py
 
 ## Структура проекта
 
-Исходный код и тесты подготовлены в архиве `lab3_translator.tar.gz`. Сам архив пока не добавлен в репозиторий; его можно скачать из текущего чата.
+Полный исходный код, тесты, начальные данные и `requirements.txt` находятся в архиве `lab3_translator.tar.gz` в корне репозитория. Распакуйте его командой `tar -xzf lab3_translator.tar.gz`, затем перейдите в папку `lab3_translator`.
 
 Основные слои: `domain` (модели и контракты), `application` (бизнес-логика), `infrastructure` (MyMemory API и JSON-хранилище), `presentation` (консольное меню).
 
