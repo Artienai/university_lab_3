@@ -1,0 +1,14 @@
+[
+    {"word": "hello", "translated": "привет", "source_language": "en", "target_language": "ru", "origin": "local"},
+    {"word": "world", "translated": "мир", "source_language": "en", "target_language": "ru", "origin": "local"},
+    {"word": "book", "translated": "книга", "source_language": "en", "target_language": "ru", "origin": "local"},
+    {"word": "freedom", "translated": "свобода", "source_language": "en", "target_language": "ru", "origin": "local"},
+    {"word": "knowledge", "translated": "знание", "source_language": "en", "target_language": "ru", "origin": "local"},
+    {"word": "apple", "translated": "яблоко", "source_language": "en", "target_language": "ru", "origin": "local"},
+    {"word": "дом", "translated": "house", "source_language": "ru", "target_language": "en", "origin": "local"},
+    {"word": "время", "translated": "time", "source_language": "ru", "target_language": "en", "origin": "local"},
+    {"word": "Apfel", "translated": "яблоко", "source_language": "de", "target_language": "ru", "origin": "local"},
+    {"word": "bonjour", "translated": "здравствуйте", "source_language": "fr", "target_language": "ru", "origin": "local"},
+    {"word": "hola", "translated": "привет", "source_language": "es", "target_language": "ru", "origin": "local"},
+    {"word": "ciao", "translated": "привет", "source_language": "it", "target_language": "ru", "origin": "local"}
+]
