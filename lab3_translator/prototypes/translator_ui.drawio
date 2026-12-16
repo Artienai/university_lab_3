@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-16T12:00:00.000Z" agent="ChatGPT" version="24.7.17">
+  <diagram id="translator-ui" name="Прототип окна">
+    <mxGraphModel dx="1200" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Переводчик иностранных слов" style="text;html=1;align=left;fontSize=24;fontStyle=1;fontColor=#263445;" vertex="1" parent="1"><mxGeometry x="60" y="35" width="650" height="45" as="geometry"/></mxCell>
+        <mxCell id="menu" value="Файл　 Словарь　 Окно　 Справка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F5F9;strokeColor=#C6D0DA;align=left;spacingLeft=12;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="90" width="1050" height="45" as="geometry"/></mxCell>
+        <mxCell id="translation" value="Перевод" style="swimlane;html=1;rounded=1;startSize=30;fillColor=#FFFFFF;strokeColor=#B8C5D2;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="60" y="155" width="1050" height="270" as="geometry"/></mxCell>
+        <mxCell id="source" value="Исходный язык&#xa;[ Английский ▼ ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#C6D0DA;align=left;spacing=12;fontSize=15;" vertex="1" parent="1"><mxGeometry x="90" y="205" width="380" height="70" as="geometry"/></mxCell>
+        <mxCell id="swap" value="⇄" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EEF5;strokeColor=#C6D0DA;fontSize=22;" vertex="1" parent="1"><mxGeometry x="520" y="215" width="70" height="50" as="geometry"/></mxCell>
+        <mxCell id="target" value="Язык перевода&#xa;[ Русский ▼ ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#C6D0DA;align=left;spacing=12;fontSize=15;" vertex="1" parent="1"><mxGeometry x="660" y="205" width="410" height="70" as="geometry"/></mxCell>
+        <mxCell id="input" value="Введите одно слово&#xa;[ слово　　　　　　　　　　　　　　　 ]　[ Перевести ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C6D0DA;align=left;spacing=12;fontSize=15;" vertex="1" parent="1"><mxGeometry x="90" y="315" width="980" height="75" as="geometry"/></mxCell>
+        <mxCell id="resulttitle" value="Результат" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#263445;" vertex="1" parent="1"><mxGeometry x="60" y="450" width="300" height="30" as="geometry"/></mxCell>
+        <mxCell id="result" value="Здесь появится перевод." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F5F9;strokeColor=#B8C5D2;align=left;spacingLeft=18;fontSize=18;fontColor=#64748B;" vertex="1" parent="1"><mxGeometry x="60" y="485" width="1050" height="90" as="geometry"/></mxCell>
+        <mxCell id="dictTitle" value="Локальный словарь" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#263445;" vertex="1" parent="1"><mxGeometry x="60" y="600" width="350" height="30" as="geometry"/></mxCell>
+        <mxCell id="table" value="Слово　　　　　　　　　　 Перевод　　　　　　　　　 Источник&#xa;apple　　　　　　　　　　 яблоко　　　　　　　　　 Вручную&#xa;book　　　　　　　　　　 книга　　　　　　　　　 API&#xa;hello　　　　　　　　　　 привет　　　　　　　　　 Кэш" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C6D0DA;align=left;spacing=12;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="635" width="1050" height="130" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
